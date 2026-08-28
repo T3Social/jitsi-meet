@@ -14,9 +14,7 @@ class Module extends \humhub\components\Module
      */
     public function getSettingsForm()
     {
-        if ($this->_settingsForm === null) {
-            $this->_settingsForm = new SettingsForm();
-        }
+        $this->_settingsForm ??= new SettingsForm();
 
         return $this->_settingsForm;
     }
